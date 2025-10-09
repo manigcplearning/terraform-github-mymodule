@@ -24,7 +24,7 @@ provider "google" {
 
 # Create a Google Compute VM Instance
 resource "google_compute_instance" "default" {
-  name         = var.instance_name
+  name         = var.instanc_name
   machine_type = var.instance_type
 
   zone = var.gcp_zone
