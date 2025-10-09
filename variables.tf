@@ -37,7 +37,7 @@ variable "gcp_zone" {
   default     = "us-central1-a"
 }
 
-variable "instance_name" {
+variable "instanc_name" {
   description = "The name of the Compute Engine instance."
   type        = string
 }
